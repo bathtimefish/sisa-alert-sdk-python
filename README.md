@@ -12,8 +12,10 @@ alerts from sensors, IoT gateways and monitoring systems to a SISA Situation Uni
 
 ## Install
 
+Not on PyPI yet; install from GitHub:
+
 ```sh
-pip install sisa-alert-sdk
+pip install git+https://github.com/bathtimefish/sisa-alert-sdk-python@v0.1.0
 ```
 
 ## Usage

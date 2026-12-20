@@ -12,8 +12,10 @@ English: [README.md](README.md)
 
 ## インストール
 
+PyPI にはまだ登録していません。GitHub から入れてください。
+
 ```sh
-pip install sisa-alert-sdk
+pip install git+https://github.com/bathtimefish/sisa-alert-sdk-python@v0.1.0
 ```
 
 ## 使い方
