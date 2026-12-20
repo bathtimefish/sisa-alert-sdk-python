@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sisa-alert-sdk"
+version = "0.1.0"
+description = "Client for SISA's alert webhook (POST /alert): send alerts from sensors, IoT devices and monitoring systems"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "BathTimeFish Inc." }]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Development Status :: 4 - Beta",
+    "Typing :: Typed",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://sisa.jp"
+Documentation = "https://docs.sisa.jp/api/alert"
+Repository = "https://github.com/bathtimefish/sisa-alert-sdk-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sisa_alert_sdk"]
